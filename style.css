@@ -1,0 +1,161 @@
+body{
+  background-color: black;
+  height: 400px;
+}
+
+
+.pic{
+  width: 600px;
+  transition: all 3s;
+}
+.pic:hover{
+width: 700px;
+transform: scale(1.0);
+}
+.image{
+  width: 300px;
+  transition: all 3s;
+}
+.image:hover{
+  width: 400px;
+  transform: scale(1.0);
+}
+
+
+.title{
+color: #f2c03b;
+font-size: 25px;
+font-weight: bold;
+}
+
+nav a:hover{
+color: #f2c03b;
+}
+.card{
+  position: relative;
+  top: -270px;
+}
+
+.data{
+  position: relative;
+  top: -300px;
+}
+.started{
+border-radius: 35px;
+padding: 10px 25px;
+position: relative;
+top: -340px;
+left: 670px;
+color:white;
+background-color:#f2c03b;
+box-shadow: 2px 2px 10px #f2c03b ;
+}
+.started:hover{
+background-color: black;
+color: #f2c03b;
+
+}
+.explore{
+border-radius: 35px;
+padding: 10px 15px;
+width: 100px;
+position: relative;
+color:white;
+background-color:grey;
+box-shadow: 2px 2px 10px gray ;
+font-weight: bold;
+}
+.explore:hover{
+background-color: black;
+color: gray;
+
+}
+.one{
+  border: 250;
+}
+.img{
+  width: 700px;
+  position: relative;
+  right: -300px;
+}
+.img:hover{
+  width: 740px;
+  cursor: pointer;
+}
+.head{
+  position: relative;
+  left: 90px;
+  top: -200px;
+}
+.para{
+  position: relative;
+  left: 90px;
+  top: -180px;
+}
+.one{
+  position: relative;
+  top:-200px;
+  left: 100px;
+  text-align: center;
+}
+.btn{
+  border-radius: 30px;
+  padding: 10px 30px;
+  background-color:#f2c03b ;
+  color: white;
+  box-shadow: 2px 2px #f2c03b ;
+  position: relative;
+  left: 100px;
+  top: -200px;
+}
+/* .text{
+  position: relative;
+  top: -1800px;
+}
+ */
+ .box{
+  position: relative;
+  top: -1050px;
+left:400px;
+ }
+ .box1{
+  position: relative;
+  left: 740px;
+  top: -1110px;
+  
+ }
+ .send{
+  border-radius: 30px;
+  padding: 10px 10px ;
+  position: relative;
+  width: 120px;
+  top: -1180px;
+  left: 1070px;
+  box-shadow: 3px 3px grey ;
+ }
+ .row{
+position: relative;
+top: -1300px;
+border: 10px grey;
+
+ }
+ .five{
+  color: grey;
+ }
+ .five:hover{
+  color: red;
+ }
+ .six{
+  position: relative;
+  top: -1360px;
+ }
+ h2{
+  color: red;
+ }
+
+.pic1{
+  width: 300px;
+}
+.pic:hover{
+  width: 500px;
+}
